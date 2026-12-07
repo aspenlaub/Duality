@@ -55,6 +55,6 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Vishizhukel" Version="2.0.2690.345" />
+    <PackageReference Include="Vishizhukel" Version="2.0.2693.513" />
   </ItemGroup>
 </Project>
